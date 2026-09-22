@@ -21,3 +21,31 @@ if ("IntersectionObserver" in window) {
 } else {
   items.forEach((el) => el.classList.add("is-visible"));
 }
+
+// Mobile menu. The button only exists below the breakpoint (CSS), so this is
+// inert on desktop where the nav is always visible.
+const navToggle = document.getElementById("navToggle");
+const siteNav = document.getElementById("site-nav");
+
+if (navToggle && siteNav) {
+  const setOpen = (open) => {
+    navToggle.setAttribute("aria-expanded", String(open));
+    siteNav.classList.toggle("is-open", open);
+  };
+
+  navToggle.addEventListener("click", () =>
+    setOpen(navToggle.getAttribute("aria-expanded") !== "true")
+  );
+
+  // Escape closes it and returns focus to the button.
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && navToggle.getAttribute("aria-expanded") === "true") {
+      setOpen(false);
+      navToggle.focus();
+    }
+  });
+
+  // Leaving the small-screen layout must not strand the nav in a hidden state.
+  const wide = window.matchMedia("(min-width: 1100px)");
+  wide.addEventListener("change", (e) => e.matches && setOpen(false));
+}

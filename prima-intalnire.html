@@ -4,14 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Prima întâlnire — Psih. Diana Caragea</title>
-  <meta name="description" content="Cum decurge prima întâlnire, cadrul de lucru, confidențialitatea și formularul prin care poți solicita o primă întâlnire, în cabinet sau online." />
+  <meta name="description" content="Cum decurge prima întâlnire, cadrul de lucru și confidențialitatea. Programare prin telefon, SMS sau WhatsApp, în cabinet sau online." />
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23004586'/%3E%3Ctext x='16' y='22' font-family='Helvetica,Arial,sans-serif' font-size='17' font-weight='700' fill='%23f4f2ed' text-anchor='middle'%3E%CE%A8%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Întâlnirea cu Sinele — Psih. Diana Caragea" />
   <meta property="og:title" content="Prima întâlnire — Psih. Diana Caragea" />
-  <meta property="og:description" content="Cum decurge prima întâlnire, cadrul de lucru, confidențialitatea și formularul prin care poți solicita o primă întâlnire, în cabinet sau online." />
+  <meta property="og:description" content="Cum decurge prima întâlnire, cadrul de lucru și confidențialitatea. Programare prin telefon, SMS sau WhatsApp, în cabinet sau online." />
   <meta property="og:url" content="https://dianacaragea.ro/prima-intalnire.html" />
   <meta property="og:locale" content="ro_RO" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -27,12 +29,22 @@
   <header class="site-header" id="siteHeader">
     <div class="wrap">
       <a class="brand" href="index.html">
-        <span class="brand__name">Intalnirea cu sinele</span>
-        <span class="brand__role">Psih. Diana Caragea</span>
+        <span class="brand__text">
+          <span class="brand__name">Intalnirea cu sinele</span>
+          <span class="brand__role">Psih. Diana Caragea</span>
+        </span>
+        <img class="brand__mark" src="images/logo.svg" alt="" width="810" height="1012" />
       </a>
 
-      <nav class="site-nav" aria-label="Navigare principală">
+      <button class="nav-toggle" type="button" id="navToggle"
+              aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+        Meniu
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navigare principală">
         <ul>
+          <li><a href="index.html">Acasă</a></li>
           <li><a href="despre-mine.html">Despre mine</a></li>
           <li><a href="cum-incepe-schimbarea.html">Cum începe schimbarea</a></li>
           <li><a href="sanatate-mintala-perinatala.html">Sănătatea mintală perinatală</a></li>
@@ -45,7 +57,7 @@
 
   <main id="continut">
     <!-- ============ PRIMA ÎNTÂLNIRE ============ -->
-    <section class="section section--hero" aria-labelledby="page-title">
+    <section class="section section--hero section--centered" aria-labelledby="page-title">
       <div class="hero-band">
         <div class="wrap">
           <p class="label rise" style="--d: 0.1s">Prima întâlnire</p>
@@ -64,7 +76,7 @@
     <hr class="rule" />
 
     <!-- ============ CUM DECURGE ============ -->
-    <section class="section" id="cum-decurge" aria-labelledby="cum-decurge-title">
+    <section class="section section--centered" id="cum-decurge" aria-labelledby="cum-decurge-title">
       <div class="wrap">
         <div class="section__head">
           <h2 class="h2 reveal" id="cum-decurge-title">Cum decurge prima întâlnire?</h2>
@@ -99,7 +111,7 @@
     <hr class="rule" />
 
     <!-- ============ DUPĂ CE TRIMIȚI MESAJUL ============ -->
-    <section class="section" id="dupa-mesaj" aria-labelledby="dupa-mesaj-title">
+    <section class="section section--centered" id="dupa-mesaj" aria-labelledby="dupa-mesaj-title">
       <div class="wrap">
         <div class="panel reveal">
           <div class="section__head">
@@ -138,7 +150,7 @@
     <hr class="rule" />
 
     <!-- ============ CONFIDENȚIALITATE ============ -->
-    <section class="section" id="confidentialitate" aria-labelledby="confidentialitate-title">
+    <section class="section section--centered" id="confidentialitate" aria-labelledby="confidentialitate-title">
       <div class="wrap">
         <div class="section__head">
           <h2 class="h2 reveal" id="confidentialitate-title">Confidențialitate</h2>
@@ -146,55 +158,10 @@
 
         <div class="prose">
           <p class="reveal" style="--d: 0.06s">
-            Atât mesajul tău, cât și tot ceea ce discutăm în cabinet sau în ședințele online rămân
+            Tot ceea ce discutăm în cabinet sau în ședințele online rămân
             confidențiale, în acord cu normele etice și profesionale ale profesiei de psiholog.
           </p>
         </div>
-      </div>
-    </section>
-
-    <hr class="rule" />
-
-    <!-- ============ FORMULAR ============ -->
-    <section class="section" id="formular" aria-labelledby="formular-title">
-      <div class="wrap">
-        <div class="section__head">
-          <h2 class="h2 reveal" id="formular-title">Formular</h2>
-        </div>
-
-        <!-- TODO: acest formular nu trimite încă nicăieri. Setează `action` către
-             un endpoint (Formspree, Netlify Forms, propriul backend) înainte de publicare. -->
-        <form class="form reveal" style="--d: 0.06s" action="" method="post">
-          <label>
-            Nume și prenume
-            <input type="text" name="nume" autocomplete="name" required />
-          </label>
-
-          <label>
-            Număr de telefon mobil
-            <input type="tel" name="telefon" autocomplete="tel" required />
-          </label>
-
-          <label>
-            Preferință
-            <select name="preferinta">
-              <option value="cabinet">În cabinet</option>
-              <option value="online">Online</option>
-              <option value="nesigur">Nu sunt sigur(ă) încă</option>
-            </select>
-          </label>
-
-          <label>
-            Vrei să îmi lași un mesaj înainte de prima întâlnire?
-            <textarea name="mesaj" rows="5"></textarea>
-          </label>
-
-          <div class="actions">
-            <button class="btn btn--primary" type="submit">
-              Trimite solicitarea pentru o primă întâlnire
-            </button>
-          </div>
-        </form>
       </div>
     </section>
 
@@ -241,6 +208,7 @@
 
       <nav aria-label="Navigare secundară">
         <ul>
+          <li><a href="index.html">Acasă</a></li>
           <li><a href="despre-mine.html">Despre mine</a></li>
           <li><a href="cum-incepe-schimbarea.html">Cum începe schimbarea</a></li>
           <li><a href="sanatate-mintala-perinatala.html">Sănătatea mintală perinatală</a></li>

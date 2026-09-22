@@ -6,7 +6,9 @@
   <title>Resurse — Psih. Diana Caragea</title>
   <meta name="description" content="Articole despre dezvoltarea psihică, relații, inconștient și schimbare, din perspectivă psihanalitică." />
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23004586'/%3E%3Ctext x='16' y='22' font-family='Helvetica,Arial,sans-serif' font-size='17' font-weight='700' fill='%23f4f2ed' text-anchor='middle'%3E%CE%A8%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Întâlnirea cu Sinele — Psih. Diana Caragea" />
@@ -27,12 +29,22 @@
   <header class="site-header" id="siteHeader">
     <div class="wrap">
       <a class="brand" href="index.html">
-        <span class="brand__name">Intalnirea cu sinele</span>
-        <span class="brand__role">Psih. Diana Caragea</span>
+        <span class="brand__text">
+          <span class="brand__name">Intalnirea cu sinele</span>
+          <span class="brand__role">Psih. Diana Caragea</span>
+        </span>
+        <img class="brand__mark" src="images/logo.svg" alt="" width="810" height="1012" />
       </a>
 
-      <nav class="site-nav" aria-label="Navigare principală">
+      <button class="nav-toggle" type="button" id="navToggle"
+              aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+        Meniu
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navigare principală">
         <ul>
+          <li><a href="index.html">Acasă</a></li>
           <li><a href="despre-mine.html">Despre mine</a></li>
           <li><a href="cum-incepe-schimbarea.html">Cum începe schimbarea</a></li>
           <li><a href="sanatate-mintala-perinatala.html">Sănătatea mintală perinatală</a></li>
@@ -44,7 +56,7 @@
   </header>
 
   <main id="continut">
-    <section class="section section--hero" aria-labelledby="page-title">
+    <section class="section section--hero section--centered" aria-labelledby="page-title">
       <div class="hero-band">
         <div class="wrap">
           <p class="label rise" style="--d: 0.1s">Resurse</p>
@@ -68,42 +80,42 @@
         <ul class="card-list">
           <li class="reveal" style="--d: 0.00s">
             <a class="card" href="resurse/ce-inseamna-sa-te-schimbi.html">
-              <span class="card__title">Ce înseamnă, de fapt, să te schimbi</span>
+              <h2 class="card__title">Ce înseamnă, de fapt, să te schimbi</h2>
               <span class="card__teaser">Schimbarea psihică nu apare dintr-odată. Se construiește treptat și, de multe ori, începe să fie observată în lucruri aparent mici.</span>
               <span class="card__more">Citește articolul →</span>
             </a>
           </li>
           <li class="reveal" style="--d: 0.06s">
             <a class="card" href="resurse/cum-construiesti-o-viata-mai-buna.html">
-              <span class="card__title">Cum construiești o viață mai bună</span>
+              <h2 class="card__title">Cum construiești o viață mai bună</h2>
               <span class="card__teaser">Un psihic sănătos nu este unul care evită dificultățile, ci unul care poate rămâne în contact cu ele fără să fie condus de ele.</span>
               <span class="card__more">Citește articolul →</span>
             </a>
           </li>
           <li class="reveal" style="--d: 0.12s">
             <a class="card" href="resurse/originea-tiparelor-relationale.html">
-              <span class="card__title">Originea tiparelor relaționale</span>
+              <h2 class="card__title">Originea tiparelor relaționale</h2>
               <span class="card__teaser">Devenim cine suntem nu independent, ci în relație cu cei din jurul nostru — iar ceea ce s-a construit în relație poate fi înțeles și transformat tot într-o relație.</span>
               <span class="card__more">Citește articolul →</span>
             </a>
           </li>
           <li class="reveal" style="--d: 0.18s">
             <a class="card" href="resurse/cum-comunica-inconstientul-cu-constientul.html">
-              <span class="card__title">Cum comunică inconștientul cu conștientul?</span>
+              <h2 class="card__title">Cum comunică inconștientul cu conștientul?</h2>
               <span class="card__teaser">Inconștientul nu este încuiat într-un loc ascuns al psihicului. Își face simțită prezența în fiecare zi — doar că nu într-un limbaj direct.</span>
               <span class="card__more">Citește articolul →</span>
             </a>
           </li>
           <li class="reveal" style="--d: 0.24s">
             <a class="card" href="resurse/ce-este-sinele.html">
-              <span class="card__title">Ce este SINELE?</span>
+              <h2 class="card__title">Ce este SINELE?</h2>
               <span class="card__teaser">Sinele este cine ești, cine ai devenit și, într-o anumită măsură, cine ai posibilitatea să devii.</span>
               <span class="card__more">Citește articolul →</span>
             </a>
           </li>
           <li class="reveal" style="--d: 0.30s">
             <a class="card" href="resurse/cand-nu-mai-poti-ramane-singur-cu-tine.html">
-              <span class="card__title">Când nu mai poți rămâne singur cu tine</span>
+              <h2 class="card__title">Când nu mai poți rămâne singur cu tine</h2>
               <span class="card__teaser">Social media nu creează neapărat golul. Dar știe foarte bine să-l ocupe.</span>
               <span class="card__more">Citește articolul →</span>
             </a>
@@ -122,6 +134,7 @@
 
       <nav aria-label="Navigare secundară">
         <ul>
+          <li><a href="index.html">Acasă</a></li>
           <li><a href="despre-mine.html">Despre mine</a></li>
           <li><a href="cum-incepe-schimbarea.html">Cum începe schimbarea</a></li>
           <li><a href="sanatate-mintala-perinatala.html">Sănătatea mintală perinatală</a></li>

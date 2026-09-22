@@ -6,7 +6,9 @@
   <title>Când nu mai poți rămâne singur cu tine — Psih. Diana Caragea</title>
   <meta name="description" content="Social media nu creează neapărat golul. Dar știe foarte bine să-l ocupe." />
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23004586'/%3E%3Ctext x='16' y='22' font-family='Helvetica,Arial,sans-serif' font-size='17' font-weight='700' fill='%23f4f2ed' text-anchor='middle'%3E%CE%A8%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="../images/favicon-16.png" />
+  <link rel="apple-touch-icon" href="../images/apple-touch-icon.png" />
 
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Întâlnirea cu Sinele — Psih. Diana Caragea" />
@@ -27,12 +29,22 @@
   <header class="site-header" id="siteHeader">
     <div class="wrap">
       <a class="brand" href="../index.html">
-        <span class="brand__name">Intalnirea cu sinele</span>
-        <span class="brand__role">Psih. Diana Caragea</span>
+        <span class="brand__text">
+          <span class="brand__name">Intalnirea cu sinele</span>
+          <span class="brand__role">Psih. Diana Caragea</span>
+        </span>
+        <img class="brand__mark" src="../images/logo.svg" alt="" width="810" height="1012" />
       </a>
 
-      <nav class="site-nav" aria-label="Navigare principală">
+      <button class="nav-toggle" type="button" id="navToggle"
+              aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+        Meniu
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navigare principală">
         <ul>
+          <li><a href="../index.html">Acasă</a></li>
           <li><a href="../despre-mine.html">Despre mine</a></li>
           <li><a href="../cum-incepe-schimbarea.html">Cum începe schimbarea</a></li>
           <li><a href="../sanatate-mintala-perinatala.html">Sănătatea mintală perinatală</a></li>
@@ -176,6 +188,7 @@
 
       <nav aria-label="Navigare secundară">
         <ul>
+          <li><a href="../index.html">Acasă</a></li>
           <li><a href="../despre-mine.html">Despre mine</a></li>
           <li><a href="../cum-incepe-schimbarea.html">Cum începe schimbarea</a></li>
           <li><a href="../sanatate-mintala-perinatala.html">Sănătatea mintală perinatală</a></li>

@@ -6,7 +6,9 @@
   <title>Întâlnirea cu Sinele — Psih. Diana Caragea</title>
   <meta name="description" content="Cabinet de psihoterapie de orientare psihanalitică relațională. Diana Caragea, psiholog clinician în supervizare. Anxietate, depresie, relații și sănătate mintală perinatală." />
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23004586'/%3E%3Ctext x='16' y='22' font-family='Helvetica,Arial,sans-serif' font-size='17' font-weight='700' fill='%23f4f2ed' text-anchor='middle'%3E%CE%A8%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Întâlnirea cu Sinele — Psih. Diana Caragea" />
@@ -27,12 +29,22 @@
   <header class="site-header" id="siteHeader">
     <div class="wrap">
       <a class="brand" href="index.html">
-        <span class="brand__name">Intalnirea cu sinele</span>
-        <span class="brand__role">Psih. Diana Caragea</span>
+        <span class="brand__text">
+          <span class="brand__name">Intalnirea cu sinele</span>
+          <span class="brand__role">Psih. Diana Caragea</span>
+        </span>
+        <img class="brand__mark" src="images/logo.svg" alt="" width="810" height="1012" />
       </a>
 
-      <nav class="site-nav" aria-label="Navigare principală">
+      <button class="nav-toggle" type="button" id="navToggle"
+              aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+        Meniu
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navigare principală">
         <ul>
+          <li><a href="index.html" aria-current="page">Acasă</a></li>
           <li><a href="despre-mine.html">Despre mine</a></li>
           <li><a href="cum-incepe-schimbarea.html">Cum începe schimbarea</a></li>
           <li><a href="sanatate-mintala-perinatala.html">Sănătatea mintală perinatală</a></li>
@@ -46,11 +58,14 @@
   <main id="continut">
     <!-- ============ IMAGINE PRINCIPALĂ ============ -->
     <section class="hero-image" aria-label="Imagine principală">
-      <!-- POZA PRINCIPALĂ — înlocuiește placeholderul cu:
-           <img src="images/hero.jpg" alt="Descrierea imaginii" width="2400" height="1200" /> -->
-      <div class="placeholder" role="img" aria-label="Imagine principală (de adăugat)">
-        <span class="media-label">(POZA PRINCIPALĂ)</span>
-      </div>
+      <img
+        src="images/carti-birou.jpeg"
+        alt="Teanc de cărți de psihanaliză și psihoterapie - Freud, Winnicott, Fromm, Bowlby, Kohut"
+        width="1600"
+        height="1066"
+        fetchpriority="high"
+        decoding="async"
+      />
     </section>
 
     <!-- ============ 1. ÎNTÂLNIREA CU SINELE ============ -->
@@ -91,13 +106,16 @@
             </div>
           </div>
 
-          <figure class="media reveal" style="--d: 0.2s">
-            <div class="blob">
-              <!-- POZA AUTOPILOT — înlocuiește placeholderul cu:
-                   <img src="images/autopilot.jpg" alt="Descrierea imaginii" width="1200" height="1500" /> -->
-              <div class="placeholder" role="img" aria-label="Imagine: pilot automat (de adăugat)">
-                <span class="media-label">(POZA AUTOPILOT)</span>
-              </div>
+          <figure class="media media--frame reveal" style="--d: 0.2s">
+            <div class="blob" style="--ratio: 1536 / 1024">
+              <img
+                src="images/autopilot.jpeg"
+                alt="Ilustrație: un întrerupător cu eticheta „Autopilot - switch on/off”"
+                width="1536"
+                height="1024"
+                loading="lazy"
+                decoding="async"
+              />
             </div>
           </figure>
         </div>
@@ -108,33 +126,48 @@
 
     <!-- ============ 2. SĂNĂTATEA MINTALĂ PERINATALĂ ============ -->
     <section class="section" id="perinatal" aria-labelledby="perinatal-title">
-      <div class="wrap">
-        <div class="panel reveal">
-          <div class="section__head">
-            <p class="label reveal" style="--d: 0.06s">Sănătatea mintală perinatală</p>
-            <h2 class="h2 reveal" id="perinatal-title" style="--d: 0.12s">
-              Sarcina și maternitatea: schimbările despre care se vorbește prea puțin
-            </h2>
+      <div class="wrap split split--media-first">
+        <figure class="media media--frame split__media reveal" style="--d: 0.1s">
+          <div class="blob" style="--ratio: 1378 / 1142">
+            <img
+              src="images/perinatal.jpeg"
+              alt="Ilustrație: siluetele a patru generații de femei, una însărcinată, cu textul „Moștenim povești, tipare și resurse.”"
+              width="1378"
+              height="1142"
+              loading="lazy"
+              decoding="async"
+            />
           </div>
+        </figure>
 
-          <div class="prose">
-            <p class="reveal" style="--d: 0.18s">
-              Perioada perinatală cuprinde <strong>sarcina și primul an după naștere</strong>. Dincolo de
-              schimbările firești ale corpului și ale vieții de familie, această perioadă poate aduce cu sine
-              una dintre <strong>cele mai profunde reorganizări psihice din viața unei femei</strong>. În
-              această etapă pot deveni mai vizibile experiențe, relații și conflicte inconștiente care
-              influențează felul în care este trăită maternitatea și relația cu sine, cu copilul și cu cei din
-              jur.
-            </p>
-            <p class="reveal" style="--d: 0.24s">
-              Înțelegerea propriei istorii poate schimba felul în care te raportezi la tine, la maternitate și
-              la copilul tău.
-            </p>
+        <div class="split__text">
+          <div class="panel reveal">
+            <div class="section__head">
+              <p class="label reveal" style="--d: 0.06s">Sănătatea mintală perinatală</p>
+              <h2 class="h2 reveal" id="perinatal-title" style="--d: 0.12s">
+                Sarcina și maternitatea: schimbările despre care se vorbește prea puțin
+              </h2>
+            </div>
 
-            <div class="actions reveal" style="--d: 0.3s">
-              <a class="btn btn--ghost" href="sanatate-mintala-perinatala.html">
-                Citește despre sănătatea mintală perinatală
-              </a>
+            <div class="prose">
+              <p class="reveal" style="--d: 0.18s">
+                Perioada perinatală cuprinde <strong>sarcina și primul an după naștere</strong>. Dincolo de
+                schimbările firești ale corpului și ale vieții de familie, această perioadă poate aduce cu sine
+                una dintre <strong>cele mai profunde reorganizări psihice din viața unei femei</strong>. În
+                această etapă pot deveni mai vizibile experiențe, relații și conflicte inconștiente care
+                influențează felul în care este trăită maternitatea și relația cu sine, cu copilul și cu cei din
+                jur.
+              </p>
+              <p class="reveal" style="--d: 0.24s">
+                Înțelegerea propriei istorii poate schimba felul în care te raportezi la tine, la maternitate și
+                la copilul tău.
+              </p>
+
+              <div class="actions reveal" style="--d: 0.3s">
+                <a class="btn btn--ghost" href="sanatate-mintala-perinatala.html">
+                  Citește despre sănătatea mintală perinatală
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -145,34 +178,49 @@
 
     <!-- ============ 3. CÂND SIMȚI CĂ AI NEVOIE DE SPRIJIN ============ -->
     <section class="section" id="sprijin" aria-labelledby="sprijin-title">
-      <div class="wrap">
-        <div class="section__head">
-          <p class="label reveal">Când simți că ai nevoie de sprijin</p>
-          <h2 class="h2-lg reveal" id="sprijin-title" style="--d: 0.08s">
-            Simptomul este începutul unei întrebări. Răspunsul îl găsim în povestea fiecărei persoane.
-          </h2>
-        </div>
+      <div class="wrap split">
+        <div class="split__text">
+          <div class="section__head">
+            <p class="label reveal">Când simți că ai nevoie de sprijin</p>
+            <h2 class="h2-lg reveal" id="sprijin-title" style="--d: 0.08s">
+              Simptomul este începutul unei întrebări. Răspunsul îl găsim în povestea fiecărei persoane.
+            </h2>
+          </div>
 
-        <div class="prose">
-          <p class="reveal" style="--d: 0.14s">
-            Suferința psihică poate lua multe forme: anxietate, atacuri de panică, stări depresive, dificultăți
-            în relații, dependență emoțională, perfecționism, rușine, vinovăție sau sentimentul că nu te mai
-            regăsești pe tine însuți. Poate traversezi o despărțire, un doliu, o schimbare importantă ori simți
-            nevoia de a te cunoaște mai profund.
-          </p>
-          <p class="reveal" style="--d: 0.2s">
-            În abordarea psihanalitică, aceste experiențe <strong>nu sunt privite ca simptome care trebuie
-            înlăturate</strong>, ci ca expresii ale lumii tale interioare care încearcă să fie înțeleasă.
-            Atunci când aceste experiențe încep să capete sens, apare posibilitatea unei schimbări care merge
-            dincolo de alinarea de moment.
-          </p>
+          <div class="prose">
+            <p class="reveal" style="--d: 0.14s">
+              Suferința psihică poate lua multe forme: anxietate, atacuri de panică, stări depresive, dificultăți
+              în relații, dependență emoțională, perfecționism, rușine, vinovăție sau sentimentul că nu te mai
+              regăsești pe tine însuți. Poate traversezi o despărțire, un doliu, o schimbare importantă ori simți
+              nevoia de a te cunoaște mai profund.
+            </p>
+            <p class="reveal" style="--d: 0.2s">
+              În abordarea psihanalitică, aceste experiențe <strong>nu sunt privite ca simptome care trebuie
+              înlăturate</strong>, ci ca expresii ale lumii tale interioare care încearcă să fie înțeleasă.
+              Atunci când aceste experiențe încep să capete sens, apare posibilitatea unei schimbări care merge
+              dincolo de alinarea de moment.
+            </p>
 
-          <div class="actions reveal" style="--d: 0.26s">
-            <a class="btn btn--ghost" href="cum-incepe-schimbarea.html">
-              Cum începe schimbarea <span class="btn__arrow" aria-hidden="true">→</span>
-            </a>
+            <div class="actions reveal" style="--d: 0.26s">
+              <a class="btn btn--ghost" href="cum-incepe-schimbarea.html">
+                Cum începe schimbarea <span class="btn__arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
           </div>
         </div>
+
+        <figure class="media media--frame split__media reveal" style="--d: 0.1s">
+          <div class="blob" style="--ratio: 1536 / 1024">
+            <img
+              src="images/simptome.jpeg"
+              alt="Ilustrație abstractă: cercuri concentrice care se unduiesc spre exterior, ca undele unui simptom"
+              width="1536"
+              height="1024"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        </figure>
       </div>
     </section>
 
@@ -180,21 +228,36 @@
 
     <!-- ============ 4. DESPRE MINE ============ -->
     <section class="section" id="despre-mine" aria-labelledby="despre-title">
-      <div class="wrap">
-        <div class="section__head">
-          <p class="label reveal" style="font-size: var(--fs-body)">Despre mine</p>
-          <h2 class="h2 reveal" id="despre-title" style="--d: 0.08s">Fiecare om are propria poveste.</h2>
-        </div>
+      <div class="wrap split split--media-first">
+        <figure class="media media--frame split__media reveal" style="--d: 0.1s">
+          <div class="blob" style="--ratio: 1 / 1">
+            <img
+              src="images/logo-intro.jpeg"
+              alt="Însemnul cabinetului: o bandă Möbius în albastru cenușiu și bej, cu textul „Întâlnirea cu sinele - Psiholog Diana Caragea”"
+              width="1254"
+              height="1254"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        </figure>
 
-        <div class="prose">
-          <p class="reveal" style="--d: 0.14s">
-            Sunt <strong>Diana Caragea</strong> - psiholog clinician în supervizare și psihoterapeut în formare
-            de orientare psihanalitică relațională, membră a Colegiului Psihologilor din România
-            (RUP&nbsp;34733).
-          </p>
+        <div class="split__text">
+          <div class="section__head">
+            <p class="label reveal" style="font-size: var(--fs-body)">Despre mine</p>
+            <h2 class="h2 reveal" id="despre-title" style="--d: 0.08s">Fiecare om are propria poveste.</h2>
+          </div>
 
-          <div class="actions reveal" style="--d: 0.2s">
-            <a class="btn btn--ghost btn--lg" href="despre-mine.html">Parcursul meu profesional</a>
+          <div class="prose">
+            <p class="reveal" style="--d: 0.14s">
+              Sunt <strong>Diana Caragea</strong> - psiholog clinician în supervizare și psihoterapeut în formare
+              de orientare psihanalitică relațională, membră a Colegiului Psihologilor din România
+              (RUP&nbsp;34733).
+            </p>
+
+            <div class="actions reveal" style="--d: 0.2s">
+              <a class="btn btn--ghost btn--lg" href="despre-mine.html">Parcursul meu profesional</a>
+            </div>
           </div>
         </div>
       </div>
@@ -228,6 +291,7 @@
 
       <nav aria-label="Navigare secundară">
         <ul>
+          <li><a href="index.html">Acasă</a></li>
           <li><a href="despre-mine.html">Despre mine</a></li>
           <li><a href="cum-incepe-schimbarea.html">Cum începe schimbarea</a></li>
           <li><a href="sanatate-mintala-perinatala.html">Sănătatea mintală perinatală</a></li>

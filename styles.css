@@ -17,6 +17,7 @@
   --paper-band: #e3ebf3;                    /* subpage feature bands */
   --off-white: #f4f2ed;                     /* footer text on navy */
   --off-white-soft: rgba(244, 242, 237, 0.72);
+  --yellow: #f2c94c;                        /* highlight line on navy */
   /* near-black carrying a trace of the 209° hue — pure #000 on a tinted
      paper reads as harsh and flattens the monochrome scheme */
   --ink: #101d27;        /* headings, titles and labels */
@@ -1432,6 +1433,33 @@ h2.card__title {
   padding: 1.5em 0 0;
   margin: clamp(2rem, 4vw, 3rem) 0 0;
   max-width: none;
+}
+
+/* Highlighted box in the footer navy */
+.statement.statement--boxed {
+  background: var(--navy);
+  color: var(--off-white);
+  border: 0;
+  border-radius: 0.75rem;
+  padding: clamp(1.25rem, 3vw, 2rem) clamp(1.5rem, 3.5vw, 2.5rem);
+}
+
+/* yellow rule across half the quote, then the label */
+.statement__credo {
+  display: block;
+  margin-top: 1.1em;
+  font-size: var(--fs-micro);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.statement__credo::before {
+  content: "";
+  display: block;
+  width: 50%;
+  height: 2px;
+  background: var(--yellow);
+  margin-bottom: 0.9em;
 }
 
 /* the collage column stays narrower than the panel and never outgrows its

@@ -14,6 +14,7 @@
   --accent-soft: #8fb6d6;
   --paper: #f4f8fb;
   --paper-deep: #e6eef6;
+  --paper-band: #e3ebf3;                    /* subpage feature bands */
   --off-white: #f4f2ed;                     /* footer text on navy */
   --off-white-soft: rgba(244, 242, 237, 0.72);
   /* near-black carrying a trace of the 209° hue — pure #000 on a tinted
@@ -1348,4 +1349,143 @@ h2.card__title {
   border-bottom: 1px solid var(--accent-soft);
   padding: 1.2em 0;
   margin-inline: auto;
+}
+
+/* ============================================================
+   CUT-OUT COLLAGES
+   ============================================================ */
+
+/* --cut is the collage's largest width: 30% above the size it first shipped
+   at (36rem in split sections, ~35rem in the subpage heroes, 38rem in the
+   homepage hero) */
+.media--cutout {
+  --cut: 46.8rem;
+}
+
+.hero-grid .media--cutout {
+  --cut: 46rem;
+}
+
+#intalnirea-cu-sinele .media--cutout {
+  --cut: 49.4rem;
+}
+
+/* the band collages shipped narrower (~34rem), so 30% lands lower */
+.section--band .split .media--cutout {
+  --cut: 44.1rem;
+}
+
+/* the collage illustrations are transparent PNGs with their own torn-paper
+   edge — they sit straight on the page, with no frame, mask or ring */
+.media--cutout::before {
+  display: none;
+}
+
+.media--cutout img {
+  width: 100%;
+  height: auto;
+}
+
+/* ============================================================
+   FEATURE BANDS (subpages: text panel beside a collage)
+   ============================================================ */
+
+/* a flat band one step deeper than the page, as in the mockups */
+.section--band {
+  background: var(--paper-band);
+}
+
+/* the subpage panel is a plain soft-edged sheet, not the homepage's
+   leaf-shaped card */
+.panel--flat {
+  border-radius: 2px;
+  border-color: rgba(143, 182, 214, 0.35);
+  background: linear-gradient(160deg, var(--paper) 0%, #ecf3fa 100%);
+  box-shadow: 0 24px 60px rgba(0, 69, 134, 0.06);
+}
+
+/* the panel always sits beside a collage, so its text reads from the left
+   like every other image-and-text section; only image-less sections centre */
+
+/* the closing statement sits under a rule across the full panel */
+.panel--flat .statement {
+  border-left: 0;
+  border-top: 1px solid var(--accent-soft);
+  padding: 1.5em 0 0;
+  margin: clamp(2rem, 4vw, 3rem) 0 0;
+  max-width: none;
+}
+
+/* the collage column stays narrower than the panel and never outgrows its
+   source resolution */
+.split__media.media--cutout {
+  padding: 0;
+  width: min(100%, var(--cut));
+  margin-inline: auto;
+}
+
+/* the opening banner: the book stack sits on the page background */
+.hero-image--cutout {
+  height: auto;
+  overflow: visible;
+  padding-top: clamp(1rem, 3vw, 2rem);
+}
+
+.hero-image--cutout img {
+  width: min(100%, 78rem);
+  height: auto;
+  margin-inline: auto;
+  object-fit: contain;
+}
+
+/* bands carry their own edge — a gradient rule against one reads as a seam */
+.rule:has(+ .section--band),
+.section--band + .rule {
+  display: none;
+}
+
+/* consecutive bands need a gap so they read as separate sheets, not one */
+.section--band + .section--band {
+  border-top: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+/* hero collage: the media column is capped like the split columns, so a
+   square cut-out never towers over its text */
+.hero-grid .media--cutout {
+  width: min(100%, var(--cut));
+  margin-inline: auto;
+}
+
+/* the subpage heroes sit their panel on the band — keep the H1 inside the
+   panel's measure */
+.panel--flat h1 {
+  max-width: 22ch;
+}
+
+/* on the bands the text panel is the wider column, the collage the narrower */
+/* the collage column is sized to the collage, so it can reach its full
+   width; the text takes what is left */
+@media (min-width: 1200px) {
+  .split:has(> .media--cutout),
+  .hero-grid:has(> .media--cutout),
+  #intalnirea-cu-sinele .hero-grid:has(> .media--cutout) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, var(--cut-col, 46.8rem));
+  }
+
+  .split--media-first:has(> .media--cutout),
+  .hero-grid--media-first:has(> .media--cutout) {
+    grid-template-columns: minmax(0, var(--cut-col, 46.8rem)) minmax(0, 1fr);
+  }
+
+  .hero-grid:has(> .media--cutout) {
+    --cut-col: 46rem;
+  }
+
+  #intalnirea-cu-sinele .hero-grid:has(> .media--cutout) {
+    --cut-col: 49.4rem;
+  }
+
+  .section--band .split:has(> .media--cutout) {
+    --cut-col: 44.1rem;
+  }
 }

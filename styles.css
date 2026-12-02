@@ -312,6 +312,8 @@ h1,
   isolation: isolate;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  text-align: center;
   gap: 0.7em;
   overflow: hidden;
   font-family: var(--sans);
@@ -373,6 +375,10 @@ h1,
 
 .btn--sm {
   font-size: var(--fs-btn-sm);
+}
+
+.btn--compact {
+  padding-inline: 1.1em;
 }
 
 /* ============================================================
@@ -1055,6 +1061,13 @@ h1,
   max-width: 30ch;
 }
 
+/* Keeps "E-mail: address" on one line where there is room */
+@media (min-width: 30rem) {
+  .site-footer__contact .nowrap {
+    white-space: nowrap;
+  }
+}
+
 .site-footer__contact a {
   padding-left: 0;
 }
@@ -1078,16 +1091,21 @@ h1,
     border-color 0.35s var(--ease);
 }
 
+.social + .social {
+  margin-left: 0.6rem;
+}
+
 .social svg {
   width: 1.35rem;
   height: 1.35rem;
 }
 
-.social:hover,
-.social:focus-visible {
+.site-footer .social:hover,
+.site-footer .social:focus-visible {
   background: var(--off-white);
   border-color: var(--off-white);
-  color: var(--navy);
+  color: #000;
+  padding-left: 0;
 }
 
 /* ============================================================

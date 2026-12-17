@@ -190,6 +190,11 @@ article cite {
   margin: 2rem 0;
 }
 
+/* landscape stills and video: as wide as the text column */
+.prose-figure--wide {
+  max-width: min(100%, var(--measure));
+}
+
 .prose-figure a {
   display: block;
   border-radius: 0.75rem;
@@ -201,7 +206,8 @@ article cite {
   opacity: 0.88;
 }
 
-.prose-figure img {
+.prose-figure img,
+.prose-figure video {
   display: block;
   width: 100%;
   height: auto;
